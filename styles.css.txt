@@ -1,0 +1,68 @@
+/* Body background and text */
+body {
+  background-color: #fdf0f6; /* Very light pink background */
+  color: #333; /* Dark text for readability */
+  font-family: Arial, sans-serif;
+}
+
+/* Menu Links */
+p a {
+  text-decoration: none;
+  color: #f9a7c0; /* Light pink color for links */
+  margin-right: 15px;
+}
+
+p a:hover {
+  color: #f7c1d3; /* A slightly darker pink for hover effect */
+  text-decoration: underline; /* Adds underline on hover */
+}
+
+/* Headings */
+h1, h2, h4 {
+  color: #f9a7c0; /* Light pink color for headings */
+  text-align: center;
+}
+
+/* Paragraphs */
+p {
+  color: #555; /* Darker grey for normal text */
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  font-size: 14px;
+  color: #f7c1d3;
+}
+
+/* Optional: Adding a peaceful background for the page */
+body {
+  background: linear-gradient(135deg, #fdf0f6 25%, #f7c1d3 75%);
+}
+
+/* Style for list items in case studies and participation pages */
+ul li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #555; /* Dark grey text */
+}
+
+ul li b {
+  color: #f9a7c0; /* Light pink color for bold text */
+}
+
+/* Buttons or links with call-to-action */
+a {
+  padding: 10px 20px;
+  background-color: #f9a7c0;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+a:hover {
+  background-color: #f7c1d3;
+  color: white;
+}
